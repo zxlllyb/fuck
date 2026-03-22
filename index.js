@@ -4,11 +4,11 @@ const { Client } = require('pg');
 const app = express();
 const port = process.env.PORT || 3000;
 
-// Neon DB 연결 설정 (Render의 DATABASE_URL 사용)
+// Neon DB 연결 설정
 const client = new Client({
   connectionString: process.env.DATABASE_URL,
   ssl: {
-    rejectUnauthorized: false // Neon 접속 시 SSL 설정 필요
+    rejectUnauthorized: false
   }
 });
 
